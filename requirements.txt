@@ -1,0 +1,14 @@
+# local pipeline (feature extraction, XGBoost, evaluation, blending)
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+matplotlib>=3.8
+scikit-learn>=1.5
+imbalanced-learn>=0.12
+xgboost>=2.0
+ipykernel                # run the notebooks in VS Code / Jupyter
+kaggle                   # download the competition data
+
+# deep learning (notebooks/kaggle_unet_arousal.ipynb runs on a Kaggle GPU, where torch is
+# already installed; only needed locally for deep_learning/):
+# torch>=2.2

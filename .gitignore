@@ -1,0 +1,32 @@
+# --- secrets (Kaggle API key etc.)
+.env
+*.env
+kaggle.json
+
+# --- Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- competition data (several GB, downloaded from Kaggle, never modified)
+data/
+
+# --- recomputable files
+# per-night feature tables, rebuilt by the scripts
+cache/
+# probabilities / predictions (large, rebuilt by the scripts)
+results/**/*.pkl
+results/logs/
+# U-Net weights and probabilities produced on Kaggle
+models/**/*.pt
+models/**/*.npz
+
+# --- editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

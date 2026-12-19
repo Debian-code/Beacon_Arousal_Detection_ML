@@ -1,0 +1,21 @@
+group,auprc_drop,grouping
+stage,0.3375246214699013,window/type
+fut3,0.20914451357066555,window/type
+con10,0.05229299637673257,window/type
+con3,0.04460216558808353,window/type
+past3,0.03202484842597131,window/type
+fut10,0.03150260512038272,window/type
+past20,0.025284740026208508,window/type
+fut20,0.008837707226409605,window/type
+con20,0.005346964989724756,window/type
+1 s (no context),-0.0018022443342035805,window/type
+past10,-0.005927483600696504,window/type
+beta,0.7129597745542774,feature family
+EMG,0.12607448618989114,feature family
+alpha,0.006794863998031864,feature family
+delta,0.0019126762904200973,feature family
+fast_slow,0.001422832305519317,feature family
+centroid,0.0009013051975743647,feature family
+sigma,0.0005803312950045288,feature family
+sef95,-0.003302071392998466,feature family
+theta,-0.003594824018709919,feature family
